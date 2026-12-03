@@ -33,5 +33,6 @@ function openChat(p){const head=$('chathead');head.replaceChildren(avatar(p));co
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));refresh()}));$('search').addEventListener('input',refresh);refresh();render('contactsList',crew,true);
 </script>
 <script src="profile.js"></script>
+<script src="community.js"></script>
 </body>
 </html>
