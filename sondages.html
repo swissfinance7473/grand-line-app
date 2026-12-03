@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+<title>Grand Line - Sondages</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ padding:20px;
+ background:#081426;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+
+h1{
+ text-align:center;
+ color:#ffcf65;
+ font-family:Georgia,serif;
+ text-shadow:0 0 20px #ffae42;
+}
+
+.panel{
+ max-width:500px;
+ margin:auto;
+ padding:22px;
+ background:#142a44;
+ border:1px solid #ffcf6555;
+ border-radius:25px;
+}
+
+button{
+ display:block;
+ width:100%;
+ padding:17px;
+ margin:12px 0;
+ border:1px solid #ffcf6555;
+ border-radius:30px;
+ background:#203d60;
+ color:white;
+ font-size:17px;
+ cursor:pointer;
+ transition:.2s;
+}
+
+button:active{
+ transform:scale(.97);
+}
+
+button.selected{
+ background:#ffcf65;
+ color:#081426;
+ box-shadow:0 0 20px #ffcf6566;
+}
+
+#resultat{
+ text-align:center;
+ color:#60efca;
+ line-height:1.6;
+}
+
+a{
+ display:block;
+ text-align:center;
+ color:#ffcf65;
+ margin:30px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h1>&#9760; GRAND LINE</h1>
+
+<div class="panel">
+
+<h2>Le choix de l'equipage</h2>
+
+<p>Quel est ton personnage favori ?</p>
+
+<button onclick="voter(this,'Luffy')">
+ Monkey D. Luffy
+</button>
+
+<button onclick="voter(this,'Zoro')">
+ Roronoa Zoro
+</button>
+
+<button onclick="voter(this,'Ace')">
+ Portgas D. Ace
+</button>
+
+<button onclick="voter(this,'Shanks')">
+ Shanks
+</button>
+
+<button onclick="voter(this,'Dragon')">
+ Monkey D. Dragon
+</button>
+
+<button onclick="voter(this,'Law')">
+ Trafalgar Law
+</button>
+
+<p id="resultat"></p>
+
+</div>
+
+<a href="./communaute.html">
+ Retour a la communaute
+</a>
+
+<script>
+
+function voter(button,nom){
+
+ document.querySelectorAll("button")
+ .forEach(b=>b.classList.remove("selected"));
+
+ button.classList.add("selected");
+
+ localStorage.setItem("grandLineVote",nom);
+
+ document.getElementById("resultat")
+ .textContent="Ton choix : "+nom+
+ ". Vote local enregistre !";
+
+}
+
+const ancienVote =
+localStorage.getItem("grandLineVote");
+
+if(ancienVote){
+
+ document.querySelectorAll("button")
+ .forEach(button=>{
+
+ if(button.textContent.includes(ancienVote)){
+  button.classList.add("selected");
+ }
+
+ });
+
+ document.getElementById("resultat")
+ .textContent="Ton choix : "+ancienVote;
+
+}
+
+</script>
+
+</body>
+</html>
