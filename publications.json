@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "auteur": "Grand Line",
+    "avatar": "🐉",
+    "categorie": "Actualités",
+    "titre": "Bienvenue sur Grand Line",
+    "contenu": "Bienvenue à tous les passionnés de One Piece !"
+  },
+  {
+    "id": 2,
+    "auteur": "Grand Line",
+    "avatar": "🔥",
+    "categorie": "Débat",
+    "titre": "Le Haki des rois",
+    "contenu": "Quel personnage possède le Haki le plus puissant ?"
+  },
+  {
+    "id": 3,
+    "auteur": "Grand Line",
+    "avatar": "⚓",
+    "categorie": "Théorie",
+    "titre": "Le secret de Laugh Tale",
+    "contenu": "Partageons nos théories sur le Nouveau Monde."
+  }
+]
